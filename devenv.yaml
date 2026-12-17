@@ -1,4 +1,9 @@
 # yaml-language-server: $schema=https://devenv.sh/devenv.schema.json
+nixpkgs:
+  # Cypress 16.2.1 bundles end-of-life Electron 41.
+  permittedInsecurePackages:
+    - cypress-16.2.1
+
 inputs:
   nixpkgs:
     url: github:cachix/devenv-nixpkgs/rolling
